@@ -23,7 +23,7 @@
 
 DataScale-AI is an open-source organization initiated by Professor Jun Yu's team at the University of Science and Technology of China (USTC). It focuses on data engineering for large models, multimodal agents, real-time digital humans, and intelligent terminal applications, continuously developing open textbooks, algorithm frameworks, inference systems, and application projects.
 
-The team is affiliated with the USTC-Huawei ICT Academy, the Multimodal Interaction Laboratory, the Multimedia Computing and Intelligent Robotics Research Center, and the Joint Research Center for Multimodal Agents.
+The team is affiliated with the USTC-Huawei ICT Academy, the Multimodal Interaction Laboratory of the National Engineering Research Center of Speech and Language Information Processing, the Multimedia Computing and Intelligent Robotics Research Center, and the Joint Research Center for Multimodal Agents.
 
 ## Representative Projects
 
