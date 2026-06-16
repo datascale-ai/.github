@@ -9,11 +9,7 @@
 🧙 Remember, you can do mighty things with the power of [Markdown](https://docs.github.com/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
 -->
 
-<p align="center">
-  <img src="https://avatars.githubusercontent.com/u/258351683?v=4" alt="DataScale-AI Logo" width="120">
-</p>
-
-<h1 align="center">DataScale-AI</h1>
+<h1 align="center"> <img src="https://avatars.githubusercontent.com/u/258351683?v=4" alt="DataScale-AI Logo" width="80" align="absmiddle" > &nbsp;&nbsp;DataScale-AI </h1>
 
 <p align="center">
   Open-source projects for large-model data engineering, multimodal agents, real-time digital humans, and intelligent terminal applications.
